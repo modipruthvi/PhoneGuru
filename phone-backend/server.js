@@ -2,12 +2,19 @@ const express = require('express');
 const mongoose = require('mongoose');
 const cors = require('cors');
 
+
 const app = express();
+
 app.use(cors({
-  origin: 'http://localhost:3000', // frontend ka origin
-  credentials: true                // credentials allow karo
+  origin: [
+    'http://localhost:3000',
+    'https://phone-guru-iota.vercel.app'
+  ],
+  credentials: true
 }));
+
 app.use(express.json());
+
 
 // ==================== MongoDB Connection ====================
 console.log("MONGO_URI loaded:", !!process.env.MONGO_URI);
