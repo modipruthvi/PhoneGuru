@@ -27,7 +27,7 @@ const SearchPage = () => {
       params.append('brand', brand);
       params.append('maxPrice', String(max));
 
-      const url = `http://localhost:5000/phones/search?${params.toString()}`;
+      const url = `https://phoneguru-backend-65ab.onrender.com/phones/search?${params.toString()}`;
       const res = await fetch(url);
 
       if (!res.ok) throw new Error(`Server responded ${res.status}`);

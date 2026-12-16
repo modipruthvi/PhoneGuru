@@ -15,7 +15,7 @@ const ProfilePage = ({ handleLogout }) => {
       setUser(null);
       return;
     }
-    fetch("http://localhost:5000/api/profile", {
+    fetch("https://phoneguru-backend-65ab.onrender.com/api/profile", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ email }),

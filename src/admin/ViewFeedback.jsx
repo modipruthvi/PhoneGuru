@@ -6,7 +6,7 @@ const ViewFeedback = () => {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/feedbacks")
+    fetch("https://phoneguru-backend-65ab.onrender.com/api/feedbacks")
       .then(res => {
         if (!res.ok) throw new Error("API Error");
         return res.json();

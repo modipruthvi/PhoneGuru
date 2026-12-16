@@ -14,14 +14,14 @@ const ViewPhones = () => {
   });
 
   const loadPhones = async () => {
-    const res = await fetch("http://localhost:5000/api/phones");
+    const res = await fetch("https://phoneguru-backend-65ab.onrender.com/api/phones");
     const data = await res.json();
     setPhones(data);
   };
 
   const handleDelete = async (id) => {
     if (window.confirm("❌ Are you sure you want to delete this phone?")) {
-      await fetch(`http://localhost:5000/api/phones/${id}`, { method: "DELETE" });
+      await fetch(`https://phoneguru-backend-65ab.onrender.com/api/phones/${id}`, { method: "DELETE" });
       loadPhones();
     }
   };
@@ -54,7 +54,7 @@ const ViewPhones = () => {
 
   // Save edited phone
   const handleSave = async (id) => {
-    await fetch(`http://localhost:5000/api/phones/${id}`, {
+    await fetch(`https://phoneguru-backend-65ab.onrender.com/api/phones/${id}`, {
       method: "PUT",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(editForm)

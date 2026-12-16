@@ -18,7 +18,7 @@ const AddPhone = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      const res = await fetch("http://localhost:5000/api/phones", {
+      const res = await fetch("https://phoneguru-backend-65ab.onrender.com/api/phones", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(form),

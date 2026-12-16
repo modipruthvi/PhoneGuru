@@ -6,7 +6,7 @@ const ViewUsers = () => {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("http://localhost:5000/api/users")
+    fetch("https://phoneguru-backend-65ab.onrender.com/api/users")
       .then(res => {
         if (!res.ok) throw new Error("API Error");
         return res.json();

@@ -27,7 +27,7 @@ const PhoneComparePage = () => {
     const [brand1, brand2] = selectedBrands;
 
     const response = await fetch(
-      `http://localhost:5000/phones/compare?brand1=${brand1}&brand2=${brand2}&minPrice=${minPrice}&maxPrice=${maxPrice}`
+      `https://phoneguru-backend-65ab.onrender.com/phones/compare?brand1=${brand1}&brand2=${brand2}&minPrice=${minPrice}&maxPrice=${maxPrice}`
     );
     const data = await response.json();
     setComparisonResult(data);

@@ -10,7 +10,7 @@ function LoginPage({ setIsLoggedIn, setIsAdmin }) { // <-- setIsAdmin prop add k
 
   const handleLogin = async () => {
     try {
-      const res = await fetch("http://localhost:5000/api/login", {
+      const res = await fetch("https://phoneguru-backend-65ab.onrender.com/api/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ email, username, password, role })

@@ -6,9 +6,9 @@ const Dashboard = () => {
 
   useEffect(() => {
     const fetchData = async () => {
-      const phones = await fetch("http://localhost:5000/api/phones").then(res => res.json());
-      const users = await fetch("http://localhost:5000/api/users").then(res => res.json());
-      const feedbacks = await fetch("http://localhost:5000/api/feedbacks").then(res => res.json());
+      const phones = await fetch("https://phoneguru-backend-65ab.onrender.com/api/phones").then(res => res.json());
+      const users = await fetch("https://phoneguru-backend-65ab.onrender.com/api/users").then(res => res.json());
+      const feedbacks = await fetch("https://phoneguru-backend-65ab.onrender.com/api/feedbacks").then(res => res.json());
       setStats({ phones: phones.length, users: users.length, feedbacks: feedbacks.length });
     };
     fetchData();

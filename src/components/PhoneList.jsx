@@ -4,7 +4,7 @@ const PhoneList = () => {
   const [phones, setPhones] = useState([]);
 
   useEffect(() => {
-    fetch('http://localhost:5000/api/phones')
+    fetch('https://phoneguru-backend-65ab.onrender.com/api/phones')
       .then(res => res.json())
       .then(data => setPhones(data));
   }, []);
